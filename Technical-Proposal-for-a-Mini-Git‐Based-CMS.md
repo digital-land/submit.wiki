@@ -1,5 +1,3 @@
-# **Technical Proposal for a Mini Git-Based CMS**
-
 ## **Overview**
 
 This proposal outlines the development of a mini Git-based CMS to provide content management capabilities using Git repositories as the backend. The CMS will be built incrementally across multiple stages, beginning with a simple YAML-based solution and progressively adding features, culminating in a user-friendly CMS interface. Each stage will be built upon before ensuring iterative and agile development.
