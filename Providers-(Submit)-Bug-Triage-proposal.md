@@ -19,9 +19,8 @@ Attendance by devs, delivery manager, product manager.
   - **S3 - Medium**: Minor functionality issues (e.g., visual glitches), affects <10% of users.
   - **S4 - Low**: Cosmetic or rare edge cases.
 - **Reproducibility Check**: Triage owner attempts to reproduce the bug using provided steps. If not reproducible, tag for clarification from the reporter.
-#### 3. When assessing severity impact and priority
-** **always prioritise user experience**.**
-Also the following:
+#### 3. When assessing severity impact and priority - **always prioritise user experience**
+Also consider the following:
   - Are there multiple reports of the same issue?
   - Does it block other dev work (e.g. Infra, DM)?
   - Estimate effort - Is it complex to fix?
