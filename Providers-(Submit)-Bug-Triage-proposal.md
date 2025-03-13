@@ -1,9 +1,9 @@
 ## Bug triage call place holder every day 0945 before our stand up - only attend if new bugs have been raised , need raising or updates need sharing.
-Attendance by devs, delivery manager, product manager. 
+### Attendance by devs, delivery manager, product manager. 
 ### 1. Bug Intake and Logging
 - **Capture Reports**: Use https://github.com/digital-land/submit/issues?q=is%3Aissue%20state%3Aopen%20label%3Abug to track and share within our internal data teams (Data Management, Infra etc). Use Providers slack channel #planning-data-providers for Comms.
-- Create bug template in GitHub to Standardise Input based on all below:
-- Require key details for each bug:
+- Use bug template in GitHub to standardise input 
+- Capture key details for each bug:
   - Description of the issue
   - Steps to reproduce
   - Expected vs. actual behaviour
@@ -11,7 +11,7 @@ Attendance by devs, delivery manager, product manager.
   - Screenshots, logs, or network requests (e.g., from browser dev tools)
   - Reporter (user, dev, design, UR, etc.)
 - **Automate Initial Logging**: if possible or add Sentry log link if applicable
-#### 2. Initial Assessment (Quick Filter)
+### 2. Initial Assessment (Quick Filter)
 - **Assign a Triage Owner**: Which dev?
 - **Classify & log Severity**: 
   - **S1 - Critical**: App-breaking (e.g., data not loading, crashes), affects >50% of users.
@@ -19,8 +19,8 @@ Attendance by devs, delivery manager, product manager.
   - **S3 - Medium**: Minor functionality issues (e.g., visual glitches), affects <10% of users.
   - **S4 - Low**: Cosmetic or rare edge cases.
 - **Reproducibility Check**: Triage owner attempts to reproduce the bug using provided steps. If not reproducible, tag for clarification from the reporter.
-#### 3. When assessing severity impact and priority - **always prioritise user experience**
-Also consider the following:
+### 3. When assessing severity, impact and priority - **always prioritise user experience**
+**Also consider the following:**
   - Are there multiple reports of the same issue?
   - Does it block other dev work (e.g. Infra, DM)?
   - Estimate effort - Is it complex to fix?
