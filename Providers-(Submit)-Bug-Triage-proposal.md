@@ -25,9 +25,9 @@
   - Does it block other dev work (e.g. Infra, DM)?
   - Estimate effort - Is it complex to fix?
 ### 4. Decide What SLA fix time is necessary?
-  - Priority 0 -Fix now (within 24hrs)
-  - Priority 1 -Fix this week
-  - Priority 2 -Fix in next 2 weeks
+  - Priority 1 -Fix now (within 24hrs)
+  - Priority 2 -Fix this week
+  - Priority 3 -Fix in next 2 weeks
   - Don't fix (or will likely be picked up by ongoing work)
 ### 5. Follow up actions/ considerations:
  - **Communicate**: Notify the reporter (user or internal team) of the status (e.g., “In Progress,” “Backlogged”) with an ETA if applicable. 
