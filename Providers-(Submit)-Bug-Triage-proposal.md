@@ -2,7 +2,7 @@
 ### Attendance by devs, delivery manager, product manager. 
 ### 1. Bug Intake and Logging
 - **Capture Reports**: Use https://github.com/digital-land/submit/issues?q=is%3Aissue%20state%3Aopen%20label%3Abug or https://github.com/orgs/digital-land/projects/7/views/11 to track and share within our internal data teams (Data Management, Infra etc). Use Providers slack channel #planning-data-providers for Comms.
-- Use bug template in GitHub to standardise input 
+- **Anyone in team** who identifies a bug should use our bug template in GitHub to standardise input 
 - Capture key details for each bug:
   - Description of the issue
   - Steps to reproduce
